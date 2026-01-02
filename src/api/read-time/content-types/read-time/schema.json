@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "read_times",
+  "info": {
+    "singularName": "read-time",
+    "pluralName": "read-times",
+    "displayName": "Read Time"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "resources": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::resource.resource",
+      "mappedBy": "read_time"
+    }
+  }
+}
